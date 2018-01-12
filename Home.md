@@ -19,7 +19,6 @@
 ## 目录和文件组成
 
 ```
-+-- doc                                       : 腾讯物联云 SDK 相关原文文档(https://cloud.tencent.com/document/product/634/11928)
 +-- LICENSE                                   : 软件许可证, 物联云 SDK 使用 MIT 协议许可
 +-- README.md                                 : 快速开始导引, 可浏览该文件快速体验如何在腾讯云创建设、获取设备等信息, 并结合设备端 SDK 连接
 
