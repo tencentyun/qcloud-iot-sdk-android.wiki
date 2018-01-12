@@ -9,14 +9,12 @@
 - 设备和数据信息安全
 - 桥接到腾讯云其他产品，对设备数据进行转发消息队列，对设备数据存储/计算
 
-![](http://qzonestyle.gtimg.cn/qzone/vas/opensns/res/doc/wxpic_20171129103055.png)
+![](http://qzonestyle.gtimg.cn/qzone/vas/opensns/res/doc/1515727928.jpg)
 以车联网为例，设备端 SDK 就是将车载终端连接到腾讯物联云 IoT Hub 的部分, 也是这组维基页面将要详细介绍的
 
 # 设备端 SDK 的概述
 
 ## 架构图
-
-![](http://qzonestyle.gtimg.cn/qzone/vas/opensns/res/doc/1515727928.jpg)
 
 ## 目录和文件组成
 
