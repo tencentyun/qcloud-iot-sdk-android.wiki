@@ -16,6 +16,8 @@
 
 ## 架构图
 
+![](http://qzonestyle.gtimg.cn/qzone/vas/opensns/res/doc/1515727928.jpg)
+
 ## 目录和文件组成
 
 ```
