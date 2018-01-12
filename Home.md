@@ -53,4 +53,7 @@
 ```
 
 # 设备端 SDK 模块介绍
-关于 SDK 模块的组成，请查看[模块介绍](https://github.com/tencentyun/qcloud-iot-sdk-android/wiki/SDK%E6%A8%A1%E5%9D%97%E4%BB%8B%E7%BB%8D)页面
+ 关于 SDK 模块的组成，请查看[模块介绍](https://github.com/tencentyun/qcloud-iot-sdk-android/wiki/SDK%E6%A8%A1%E5%9D%97%E4%BB%8B%E7%BB%8D)页面
+
+# 设备端 SDK 使用
+ 关于 SDK 使用及相关接口说明，请查看[SDK 使用](https://github.com/tencentyun/qcloud-iot-sdk-android/wiki/SDK%E4%BD%BF%E7%94%A8)页面
