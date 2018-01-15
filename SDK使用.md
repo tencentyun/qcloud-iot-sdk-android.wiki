@@ -60,7 +60,8 @@ dependencies {
 | 8    | subscribe                          | 订阅 MQTT 主题                    |
 | 8    | unSubscribe                        | 取消订阅 MQTT 主题                 |
 | 9    | publish                            | 发布 MQTT 消息                    |
-| 10   | clear                              | 释放资源                          |
+| 10   | setBufferOpts                      | 设置断连状态 buffer 缓冲区          |
+| 11   | clear                              | 释放资源                          |
 
 ### Shadow远程服务客户端 - TXShadowClient
 
@@ -79,4 +80,5 @@ dependencies {
 | 11   | registerProperty                   | 注册设备属性                            |
 | 12   | unRegisterProperty                 | 取消注册设备属性                         |
 | 13   | reportNullDesiredInfo              | 更新 delta 信息后，上报空的 desired 信息  |
-| 14   | clear                              | 释放资源                               |
+| 14   | setBufferOpts                      | 设置断连状态 buffer 缓冲区               |
+| 15   | clear                              | 释放资源                               |
